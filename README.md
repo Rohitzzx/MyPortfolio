@@ -4,7 +4,7 @@ Welcome to my personal portfolio! This website showcases my technical skills, pr
 
 ## 🌐 Live Portfolio
 
-[Visit My Portfolio](https://rohitzzx.github.io/myportfolio/)
+[Visit My Portfolio]([(https://rohitzzx.github.io/MyPortfolio/)])
 
 ## 👨‍💻 About Me
 
